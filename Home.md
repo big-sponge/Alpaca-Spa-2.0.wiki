@@ -21,7 +21,7 @@ Alpaca-Spa ：  [http://www.tkc8.com](http://www.tkc8.com)
 
 [入门示例](入门示例)
 
-[模版语法](模版语法)
+[模板语法](模板语法)
 
 [路由](路由)
 
